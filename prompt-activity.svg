@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="751" height="211" viewBox="0 0 751 211" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img" aria-labelledby="t">
-<title id="t">About 2,772 prompts to Claude Code in the last year: 1,392 logged, about 1,380 estimated from commits</title>
+<title id="t">About 2,789 prompts to Claude Code in the last year: 1,402 logged, about 1,387 estimated from commits</title>
 <rect width="751" height="211" rx="6" fill="#0d1117"/>
 <g transform="translate(16 16)">
-<text x="0" y="14" font-size="14" fill="#f0f6fc">About 2,772 prompts to Claude Code in the last year</text>
+<text x="0" y="14" font-size="14" fill="#f0f6fc">About 2,789 prompts to Claude Code in the last year</text>
 <text x="30" y="37" font-size="11" fill="#9198a1">Dec</text>
 <text x="82" y="37" font-size="11" fill="#9198a1">Jan</text>
 <text x="134" y="37" font-size="11" fill="#9198a1">Feb</text>
@@ -200,7 +200,7 @@
 <rect class="day" data-tip="No prompts on June 4th." x="355" y="96" width="10" height="10" rx="2" fill="#151b23" stroke="rgba(240,246,252,0.06)"><title>No prompts on June 4th.</title></rect>
 <rect class="day" data-tip="No prompts on June 5th." x="355" y="109" width="10" height="10" rx="2" fill="#151b23" stroke="rgba(240,246,252,0.06)"><title>No prompts on June 5th.</title></rect>
 <rect class="day" data-tip="About 38 prompts on June 6th, estimated from commits." x="355" y="122" width="10" height="10" rx="2" fill="#79c0ff" stroke="rgba(240,246,252,0.06)"><title>About 38 prompts on June 6th, estimated from commits.</title></rect>
-<rect class="day" data-tip="About 88 prompts on June 7th, estimated from commits." x="368" y="44" width="10" height="10" rx="2" fill="#79c0ff" stroke="rgba(240,246,252,0.06)"><title>About 88 prompts on June 7th, estimated from commits.</title></rect>
+<rect class="day" data-tip="About 89 prompts on June 7th, estimated from commits." x="368" y="44" width="10" height="10" rx="2" fill="#79c0ff" stroke="rgba(240,246,252,0.06)"><title>About 89 prompts on June 7th, estimated from commits.</title></rect>
 <rect class="day" data-tip="About 87 prompts on June 8th, estimated from commits." x="368" y="57" width="10" height="10" rx="2" fill="#79c0ff" stroke="rgba(240,246,252,0.06)"><title>About 87 prompts on June 8th, estimated from commits.</title></rect>
 <rect class="day" data-tip="About 6 prompts on June 9th, estimated from commits." x="368" y="70" width="10" height="10" rx="2" fill="#0c2d6b" stroke="rgba(240,246,252,0.06)"><title>About 6 prompts on June 9th, estimated from commits.</title></rect>
 <rect class="day" data-tip="No prompts on June 10th." x="368" y="83" width="10" height="10" rx="2" fill="#151b23" stroke="rgba(240,246,252,0.06)"><title>No prompts on June 10th.</title></rect>
@@ -209,8 +209,8 @@
 <rect class="day" data-tip="No prompts on June 13th." x="368" y="122" width="10" height="10" rx="2" fill="#151b23" stroke="rgba(240,246,252,0.06)"><title>No prompts on June 13th.</title></rect>
 <rect class="day" data-tip="No prompts on June 14th." x="381" y="44" width="10" height="10" rx="2" fill="#151b23" stroke="rgba(240,246,252,0.06)"><title>No prompts on June 14th.</title></rect>
 <rect class="day" data-tip="No prompts on June 15th." x="381" y="57" width="10" height="10" rx="2" fill="#151b23" stroke="rgba(240,246,252,0.06)"><title>No prompts on June 15th.</title></rect>
-<rect class="day" data-tip="About 36 prompts on June 16th, estimated from commits." x="381" y="70" width="10" height="10" rx="2" fill="#388bfd" stroke="rgba(240,246,252,0.06)"><title>About 36 prompts on June 16th, estimated from commits.</title></rect>
-<rect class="day" data-tip="About 77 prompts on June 17th, estimated from commits." x="381" y="83" width="10" height="10" rx="2" fill="#79c0ff" stroke="rgba(240,246,252,0.06)"><title>About 77 prompts on June 17th, estimated from commits.</title></rect>
+<rect class="day" data-tip="About 37 prompts on June 16th, estimated from commits." x="381" y="70" width="10" height="10" rx="2" fill="#388bfd" stroke="rgba(240,246,252,0.06)"><title>About 37 prompts on June 16th, estimated from commits.</title></rect>
+<rect class="day" data-tip="About 78 prompts on June 17th, estimated from commits." x="381" y="83" width="10" height="10" rx="2" fill="#79c0ff" stroke="rgba(240,246,252,0.06)"><title>About 78 prompts on June 17th, estimated from commits.</title></rect>
 <rect class="day" data-tip="About 32 prompts on June 18th, estimated from commits." x="381" y="96" width="10" height="10" rx="2" fill="#388bfd" stroke="rgba(240,246,252,0.06)"><title>About 32 prompts on June 18th, estimated from commits.</title></rect>
 <rect class="day" data-tip="About 3 prompts on June 19th, estimated from commits." x="381" y="109" width="10" height="10" rx="2" fill="#0c2d6b" stroke="rgba(240,246,252,0.06)"><title>About 3 prompts on June 19th, estimated from commits.</title></rect>
 <rect class="day" data-tip="No prompts on June 20th." x="381" y="122" width="10" height="10" rx="2" fill="#151b23" stroke="rgba(240,246,252,0.06)"><title>No prompts on June 20th.</title></rect>
@@ -226,7 +226,7 @@
 <rect class="day" data-tip="No prompts on June 30th." x="407" y="70" width="10" height="10" rx="2" fill="#151b23" stroke="rgba(240,246,252,0.06)"><title>No prompts on June 30th.</title></rect>
 <rect class="day" data-tip="No prompts on July 1st." x="407" y="83" width="10" height="10" rx="2" fill="#151b23" stroke="rgba(240,246,252,0.06)"><title>No prompts on July 1st.</title></rect>
 <rect class="day" data-tip="About 25 prompts on July 2nd, estimated from commits." x="407" y="96" width="10" height="10" rx="2" fill="#388bfd" stroke="rgba(240,246,252,0.06)"><title>About 25 prompts on July 2nd, estimated from commits.</title></rect>
-<rect class="day" data-tip="About 15 prompts on July 3rd, estimated from commits." x="407" y="109" width="10" height="10" rx="2" fill="#1158c7" stroke="rgba(240,246,252,0.06)"><title>About 15 prompts on July 3rd, estimated from commits.</title></rect>
+<rect class="day" data-tip="About 16 prompts on July 3rd, estimated from commits." x="407" y="109" width="10" height="10" rx="2" fill="#1158c7" stroke="rgba(240,246,252,0.06)"><title>About 16 prompts on July 3rd, estimated from commits.</title></rect>
 <rect class="day" data-tip="No prompts on July 4th." x="407" y="122" width="10" height="10" rx="2" fill="#151b23" stroke="rgba(240,246,252,0.06)"><title>No prompts on July 4th.</title></rect>
 <rect class="day" data-tip="About 49 prompts on July 5th, estimated from commits." x="420" y="44" width="10" height="10" rx="2" fill="#79c0ff" stroke="rgba(240,246,252,0.06)"><title>About 49 prompts on July 5th, estimated from commits.</title></rect>
 <rect class="day" data-tip="About 42 prompts on July 6th, estimated from commits." x="420" y="57" width="10" height="10" rx="2" fill="#79c0ff" stroke="rgba(240,246,252,0.06)"><title>About 42 prompts on July 6th, estimated from commits.</title></rect>
@@ -253,8 +253,8 @@
 <rect class="day" data-tip="About 17 prompts on July 27th, estimated from commits." x="459" y="57" width="10" height="10" rx="2" fill="#1158c7" stroke="rgba(240,246,252,0.06)"><title>About 17 prompts on July 27th, estimated from commits.</title></rect>
 <rect class="day" data-tip="No prompts on July 28th." x="459" y="70" width="10" height="10" rx="2" fill="#151b23" stroke="rgba(240,246,252,0.06)"><title>No prompts on July 28th.</title></rect>
 <rect class="day" data-tip="About 18 prompts on July 29th, estimated from commits." x="459" y="83" width="10" height="10" rx="2" fill="#1158c7" stroke="rgba(240,246,252,0.06)"><title>About 18 prompts on July 29th, estimated from commits.</title></rect>
-<rect class="day" data-tip="About 94 prompts on July 30th, estimated from commits." x="459" y="96" width="10" height="10" rx="2" fill="#79c0ff" stroke="rgba(240,246,252,0.06)"><title>About 94 prompts on July 30th, estimated from commits.</title></rect>
-<rect class="day" data-tip="About 29 prompts on July 31st, estimated from commits." x="459" y="109" width="10" height="10" rx="2" fill="#388bfd" stroke="rgba(240,246,252,0.06)"><title>About 29 prompts on July 31st, estimated from commits.</title></rect>
+<rect class="day" data-tip="About 95 prompts on July 30th, estimated from commits." x="459" y="96" width="10" height="10" rx="2" fill="#79c0ff" stroke="rgba(240,246,252,0.06)"><title>About 95 prompts on July 30th, estimated from commits.</title></rect>
+<rect class="day" data-tip="About 30 prompts on July 31st, estimated from commits." x="459" y="109" width="10" height="10" rx="2" fill="#388bfd" stroke="rgba(240,246,252,0.06)"><title>About 30 prompts on July 31st, estimated from commits.</title></rect>
 <rect class="day" data-tip="No prompts on August 1st." x="459" y="122" width="10" height="10" rx="2" fill="#151b23" stroke="rgba(240,246,252,0.06)"><title>No prompts on August 1st.</title></rect>
 <rect class="day" data-tip="About 25 prompts on August 2nd, estimated from commits." x="472" y="44" width="10" height="10" rx="2" fill="#388bfd" stroke="rgba(240,246,252,0.06)"><title>About 25 prompts on August 2nd, estimated from commits.</title></rect>
 <rect class="day" data-tip="About 45 prompts on August 3rd, estimated from commits." x="472" y="57" width="10" height="10" rx="2" fill="#79c0ff" stroke="rgba(240,246,252,0.06)"><title>About 45 prompts on August 3rd, estimated from commits.</title></rect>
@@ -274,7 +274,7 @@
 <rect class="day" data-tip="About 27 prompts on August 17th, estimated from commits." x="498" y="57" width="10" height="10" rx="2" fill="#388bfd" stroke="rgba(240,246,252,0.06)"><title>About 27 prompts on August 17th, estimated from commits.</title></rect>
 <rect class="day" data-tip="No prompts on August 18th." x="498" y="70" width="10" height="10" rx="2" fill="#151b23" stroke="rgba(240,246,252,0.06)"><title>No prompts on August 18th.</title></rect>
 <rect class="day" data-tip="About 66 prompts on August 19th, estimated from commits." x="498" y="83" width="10" height="10" rx="2" fill="#79c0ff" stroke="rgba(240,246,252,0.06)"><title>About 66 prompts on August 19th, estimated from commits.</title></rect>
-<rect class="day" data-tip="About 53 prompts on August 20th, estimated from commits." x="498" y="96" width="10" height="10" rx="2" fill="#79c0ff" stroke="rgba(240,246,252,0.06)"><title>About 53 prompts on August 20th, estimated from commits.</title></rect>
+<rect class="day" data-tip="About 54 prompts on August 20th, estimated from commits." x="498" y="96" width="10" height="10" rx="2" fill="#79c0ff" stroke="rgba(240,246,252,0.06)"><title>About 54 prompts on August 20th, estimated from commits.</title></rect>
 <rect class="day" data-tip="No prompts on August 21st." x="498" y="109" width="10" height="10" rx="2" fill="#151b23" stroke="rgba(240,246,252,0.06)"><title>No prompts on August 21st.</title></rect>
 <rect class="day" data-tip="No prompts on August 22nd." x="498" y="122" width="10" height="10" rx="2" fill="#151b23" stroke="rgba(240,246,252,0.06)"><title>No prompts on August 22nd.</title></rect>
 <rect class="day" data-tip="No prompts on August 23rd." x="511" y="44" width="10" height="10" rx="2" fill="#151b23" stroke="rgba(240,246,252,0.06)"><title>No prompts on August 23rd.</title></rect>
@@ -382,17 +382,17 @@
 <rect class="day" data-tip="76 prompts on December 3rd." x="693" y="96" width="10" height="10" rx="2" fill="#56d364" stroke="rgba(240,246,252,0.06)"><title>76 prompts on December 3rd.</title></rect>
 <rect class="day" data-tip="29 prompts on December 4th." x="693" y="109" width="10" height="10" rx="2" fill="#2ea043" stroke="rgba(240,246,252,0.06)"><title>29 prompts on December 4th.</title></rect>
 <rect class="day" data-tip="43 prompts on December 5th." x="693" y="122" width="10" height="10" rx="2" fill="#56d364" stroke="rgba(240,246,252,0.06)"><title>43 prompts on December 5th.</title></rect>
-<rect class="day" data-tip="37 prompts on December 6th." x="706" y="44" width="10" height="10" rx="2" fill="#56d364" stroke="rgba(240,246,252,0.06)"><title>37 prompts on December 6th.</title></rect>
+<rect class="day" data-tip="47 prompts on December 6th." x="706" y="44" width="10" height="10" rx="2" fill="#56d364" stroke="rgba(240,246,252,0.06)"><title>47 prompts on December 6th.</title></rect>
 <rect x="30" y="142" width="10" height="10" rx="2" fill="#033a16" stroke="rgba(240,246,252,0.06)"/>
 <rect x="43" y="142" width="10" height="10" rx="2" fill="#196c2e" stroke="rgba(240,246,252,0.06)"/>
 <rect x="56" y="142" width="10" height="10" rx="2" fill="#2ea043" stroke="rgba(240,246,252,0.06)"/>
 <rect x="69" y="142" width="10" height="10" rx="2" fill="#56d364" stroke="rgba(240,246,252,0.06)"/>
-<text x="86" y="151" font-size="11" fill="#9198a1">Logged: 1,392 prompts in Claude Code's local logs</text>
+<text x="86" y="151" font-size="11" fill="#9198a1">Logged: 1,402 prompts in Claude Code's local logs</text>
 <rect x="30" y="160" width="10" height="10" rx="2" fill="#0c2d6b" stroke="rgba(240,246,252,0.06)"/>
 <rect x="43" y="160" width="10" height="10" rx="2" fill="#1158c7" stroke="rgba(240,246,252,0.06)"/>
 <rect x="56" y="160" width="10" height="10" rx="2" fill="#388bfd" stroke="rgba(240,246,252,0.06)"/>
 <rect x="69" y="160" width="10" height="10" rx="2" fill="#79c0ff" stroke="rgba(240,246,252,0.06)"/>
-<text x="86" y="169" font-size="11" fill="#9198a1">Estimated: about 1,380, from commits on days without logs (1.40 prompts per commit)</text>
+<text x="86" y="169" font-size="11" fill="#9198a1">Estimated: about 1,387, from commits on days without logs (1.41 prompts per commit)</text>
 <text x="618" y="151" font-size="11" fill="#9198a1" text-anchor="end">Less</text>
 <rect x="624" y="142" width="10" height="10" rx="2" fill="#151b23" stroke="rgba(240,246,252,0.06)"/>
 <rect x="637" y="142" width="10" height="10" rx="2" fill="#033a16" stroke="rgba(240,246,252,0.06)"/>
