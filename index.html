@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+<title>Prompt activity – jonkul</title>
+<style>
+  :root { color-scheme: dark; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center;
+    background: #010409; color: #9198a1;
+    font: 14px/1.5 -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;
+  }
+  main { width: min(785px, 100vw - 32px); }
+  #graph svg { display: block; width: 100%; height: auto; }
+  #graph .day { cursor: pointer; }
+  #graph .day.on { stroke: #f0f6fc; stroke-width: 1; }
+  a { color: #4493f8; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  p { margin: 12px 0 0; font-size: 12px; }
+  /* Same look as GitHub's contribution tooltip. */
+  #tip {
+    position: fixed; z-index: 1; pointer-events: none; display: none;
+    padding: 4px 8px; border-radius: 6px; background: #3d444d; color: #fff;
+    font-size: 12px; line-height: 1.5; white-space: nowrap;
+    transform: translate(-50%, calc(-100% - 8px));
+  }
+  #tip::after {
+    content: ''; position: absolute; left: 50%; top: 100%; margin-left: -6px;
+    border: 6px solid transparent; border-top-color: #3d444d;
+  }
+</style>
+</head>
+<body>
+<main>
+  <div id="graph" aria-live="polite">Loading…</div>
+  <p><a href="https://github.com/jonkul">Back to github.com/jonkul</a></p>
+</main>
+<div id="tip" role="tooltip"></div>
+<script>
+  const graph = document.getElementById('graph');
+  const tip = document.getElementById('tip');
+  let on = null;
+
+  function show(day) {
+    if (on) on.classList.remove('on');
+    on = day;
+    if (!day) { tip.style.display = 'none'; return; }
+    day.classList.add('on');
+    tip.textContent = day.dataset.tip;
+    tip.style.display = 'block';
+    const r = day.getBoundingClientRect();
+    const half = tip.offsetWidth / 2;
+    // Keep the bubble on screen near the left and right edges.
+    const x = Math.min(Math.max(r.left + r.width / 2, half + 4), innerWidth - half - 4);
+    tip.style.left = x + 'px';
+    tip.style.top = r.top + 'px';
+  }
+
+  fetch('prompt-activity.svg', { cache: 'no-cache' })
+    .then((res) => { if (!res.ok) throw new Error(res.status); return res.text(); })
+    .then((svg) => {
+      graph.innerHTML = svg;
+      // The page has its own tooltip, so drop the browser's plain one.
+      graph.querySelectorAll('.day title').forEach((t) => t.remove());
+      graph.addEventListener('pointerover', (e) => show(e.target.closest('.day')));
+      graph.addEventListener('pointerleave', () => show(null));
+      addEventListener('scroll', () => show(null), { passive: true });
+    })
+    .catch(() => { graph.textContent = 'The graph could not load. Try again later.'; });
+</script>
+</body>
+</html>

@@ -123,6 +123,19 @@ const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', '
 const CELL = 10, STEP = 13, LEFT = 30, TOP = 44;
 const fmt = (n) => Math.round(n).toLocaleString('en-US');
 
+const FULL_MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const ordinal = (n) => n + (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
+
+// GitHub's wording: "56 contributions on November 1st."
+function tipText(x) {
+  const when = `on ${FULL_MONTHS[x.d.getMonth()]} ${ordinal(x.d.getDate())}`;
+  const s = x.n === 1 ? '' : 's';
+  if (x.n === 0) return `No prompts ${when}.`;
+  if (!x.est) return `${x.n} prompt${s} ${when}.`;
+  if (!x.real) return `About ${x.n} prompt${s} ${when}, estimated from commits.`;
+  return `About ${x.n} prompt${s} ${when}: ${x.real} logged, about ${x.est} estimated from commits.`;
+}
+
 function quantile(sorted, q) {
   const i = (sorted.length - 1) * q;
   const lo = Math.floor(i), hi = Math.ceil(i);
@@ -175,9 +188,8 @@ function draw({ logged, estimated, ratio }, today) {
   for (const x of cells) {
     // A day takes the colour of whichever part is bigger.
     const fill = x.n === 0 ? c.empty : (x.est > x.real ? c.estimated : c.logged)[level(x.n)];
-    let tip = `${x.n === 0 ? 'No' : x.n} prompt${x.n === 1 ? '' : 's'} on ${x.k}`;
-    if (x.est) tip += x.real ? ` (${x.real} logged, about ${x.est} estimated from commits)` : ' (estimated from commits)';
-    out.push(`<rect x="${LEFT + x.week * STEP}" y="${TOP + x.dow * STEP}" width="${CELL}" height="${CELL}" rx="2" fill="${fill}" stroke="${c.edge}"><title>${tip}</title></rect>`);
+    const tip = tipText(x);
+    out.push(`<rect class="day" data-tip="${tip}" x="${LEFT + x.week * STEP}" y="${TOP + x.dow * STEP}" width="${CELL}" height="${CELL}" rx="2" fill="${fill}" stroke="${c.edge}"><title>${tip}</title></rect>`);
   }
 
   // Legend: one row per colour, Less/More on the right like GitHub.
