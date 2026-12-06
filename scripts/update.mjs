@@ -3,7 +3,8 @@
 // Blue days: estimated from my commits, for days before the logs were kept.
 // Only one number per day goes public: no repo names, no prompt text.
 //   node scripts/update.mjs          rebuild prompt-activity.svg
-//   node scripts/update.mjs --push   rebuild, commit and push if they changed
+//   node scripts/update.mjs --push   rebuild, commit and push if it changed
+//   add --log to write the output to update.log (used by the daily Windows task)
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -197,6 +198,13 @@ function draw({ logged, estimated, ratio }, today) {
   out.push('</g>');
   out.push('</svg>');
   return { svg: out.join('\n') + '\n', sumReal, sumEst };
+}
+
+// --log: append output to update.log (the daily task has no console).
+if (process.argv.includes('--log')) {
+  const file = path.join(self, 'update.log');
+  console.log = (...a) => fs.appendFileSync(file, a.join(' ') + '\n');
+  process.on('uncaughtException', (e) => { console.log(`${new Date().toISOString()} ERROR ${e.stack || e}`); process.exit(1); });
 }
 
 const data = await collect();
