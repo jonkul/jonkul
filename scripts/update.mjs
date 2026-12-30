@@ -2,8 +2,10 @@
 // Green days: counted from the local session logs (~/.claude/projects/*/*.jsonl).
 // Blue days: estimated from my commits, for days before the logs were kept.
 // Only one number per day goes public: no repo names, no prompt text.
+// Works on several computers: each one saves its own counts in data/<name>.json, and the graph adds them up.
+// A new computer needs a name once:  git config promptactivity.computer <name>
 //   node scripts/update.mjs          rebuild prompt-activity.svg
-//   node scripts/update.mjs --push   rebuild, commit and push if it changed
+//   node scripts/update.mjs --push   get the other computers' counts, rebuild, commit and push if it changed
 //   add --log to write the output to update.log (used by the daily Windows task)
 import fs from 'node:fs';
 import os from 'node:os';
@@ -18,6 +20,18 @@ const REPOS = process.env.REPOS_ROOT || 'E:/Misc/Repositories'; // repos sit at 
 // Claude Code kept logs for 30 days until 2026-12-06, so before this day the logs have gaps.
 const LOGS_COMPLETE_FROM = '2026-11-06';
 const FALLBACK_RATIO = 1.38;
+const DATA = path.join(self, 'data');
+const git = (...a) => execFileSync('git', ['-C', self, ...a], { encoding: 'utf8' });
+
+// The name is public, so it is chosen by hand and never taken from the computer.
+function computerName() {
+  let name = '';
+  try { name = git('config', 'promptactivity.computer').trim(); } catch { /* not set */ }
+  // The first computer, the one with the repos on E:, needs no setup.
+  if (!name && fs.existsSync('E:/Misc/Repositories')) name = 'main';
+  if (!/^[a-z0-9-]+$/.test(name)) throw new Error('Name this computer first: git config promptactivity.computer <name> (a-z, 0-9 and -)');
+  return name;
+}
 
 // Lines that sit in the log as "user" but were not typed by me.
 const notTyped = /^\s*(<local-command-stdout>|<local-command-stderr>|<command-message>|<task-notification>|<system-reminder>|Caveat:|\[Request interrupted)/;
@@ -30,7 +44,8 @@ const folderOf = (p) => path.resolve(p).replace(/[^a-zA-Z0-9]/g, '-').toLowerCas
 function typedText(content) {
   if (typeof content === 'string') return content;
   if (!Array.isArray(content) || content.some((c) => c.type === 'tool_result')) return null;
-  const t = content.filter((c) => c.type === 'text').map((c) => c.text).join('\n');
+  // The desktop app can put its own block before the typed one, so check each block.
+  const t = content.filter((c) => c.type === 'text' && !notTyped.test(c.text)).map((c) => c.text).join('\n');
   return t || (content.some((c) => c.type === 'image') ? '[image]' : null);
 }
 
@@ -111,7 +126,35 @@ async function collect() {
       if (d < LOGS_COMPLETE_FROM && !p[d]) estimated[d] = (estimated[d] || 0) + c * ratio;
     }
   }
-  return { logged, estimated, ratio };
+  return { logged, estimated, ratio, hasRepos: repos.length > 0 };
+}
+
+const sorted = (days) => Object.fromEntries(Object.entries(days).sort(([a], [b]) => (a < b ? -1 : 1)));
+
+// Saves this computer's counts, then adds up the files of all computers.
+function combine(name, fresh) {
+  fs.mkdirSync(DATA, { recursive: true });
+  const file = path.join(DATA, `${name}.json`);
+  const mine = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : { logged: {}, estimated: {} };
+  // Claude Code deletes old logs, so a day never goes below what was counted before.
+  for (const [d, n] of Object.entries(fresh.logged)) mine.logged[d] = Math.max(n, mine.logged[d] || 0);
+  if (fresh.hasRepos) {
+    mine.ratio = fresh.ratio;
+    mine.estimated = Object.fromEntries(Object.entries(fresh.estimated).map(([d, n]) => [d, Math.round(n)]).filter(([, n]) => n));
+  }
+  mine.logged = sorted(mine.logged);
+  mine.estimated = sorted(mine.estimated);
+  fs.writeFileSync(file, JSON.stringify(mine, null, 1) + '\n');
+
+  const all = { logged: {}, estimated: {}, ratio: FALLBACK_RATIO };
+  for (const f of fs.readdirSync(DATA).filter((x) => x.endsWith('.json'))) {
+    const d = JSON.parse(fs.readFileSync(path.join(DATA, f), 'utf8'));
+    for (const [k, n] of Object.entries(d.logged)) all.logged[k] = (all.logged[k] || 0) + n;
+    // Clones of one repo on two computers hold the same commits, so take the larger estimate, not the sum.
+    for (const [k, n] of Object.entries(d.estimated)) all.estimated[k] = Math.max(n, all.estimated[k] || 0);
+    if (d.ratio) all.ratio = d.ratio;
+  }
+  return all;
 }
 
 // GitHub's dark colours: BRIGHTER means more (Jon's rule). Green = logged, blue = estimated.
@@ -219,16 +262,22 @@ if (process.argv.includes('--log')) {
   process.on('uncaughtException', (e) => { console.log(`${new Date().toISOString()} ERROR ${e.stack || e}`); process.exit(1); });
 }
 
-const data = await collect();
+const name = computerName();
+const push = process.argv.includes('--push');
+if (push) {
+  // The graph is redrawn below, so it never has to be merged by hand.
+  git('checkout', '--', 'prompt-activity.svg');
+  git('pull', '--rebase', '--autostash', '-X', 'theirs');
+}
+const data = combine(name, await collect());
 const today = new Date();
 const r = draw(data, today);
 fs.writeFileSync(path.join(self, 'prompt-activity.svg'), r.svg);
 const summary = `${r.sumReal} logged + ${r.sumEst} estimated (${data.ratio.toFixed(3)} prompts per commit)`;
 console.log(`${new Date().toISOString()} ${summary}`);
 
-if (process.argv.includes('--push')) {
-  const git = (...a) => execFileSync('git', ['-C', self, ...a], { encoding: 'utf8' });
-  git('add', 'prompt-activity.svg');
+if (push) {
+  git('add', 'prompt-activity.svg', 'data');
   if (git('diff', '--cached', '--name-only').trim()) {
     git('commit', '-m', `chore: prompt activity ${key(today)}, ${r.sumReal} logged`);
     git('push');
