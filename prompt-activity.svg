@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="751" height="211" viewBox="0 0 751 211" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img" aria-labelledby="t">
-<title id="t">About 3,674 prompts to Claude Code in the last year: 2,251 logged, about 1,423 estimated from commits</title>
+<title id="t">About 3,678 prompts to Claude Code in the last year: 2,255 logged, about 1,423 estimated from commits</title>
 <rect width="751" height="211" rx="6" fill="#0d1117"/>
 <g transform="translate(16 16)">
-<text x="0" y="14" font-size="14" fill="#f0f6fc">About 3,674 prompts to Claude Code in the last year</text>
+<text x="0" y="14" font-size="14" fill="#f0f6fc">About 3,678 prompts to Claude Code in the last year</text>
 <text x="30" y="37" font-size="11" fill="#9198a1">Dec</text>
 <text x="95" y="37" font-size="11" fill="#9198a1">Feb</text>
 <text x="147" y="37" font-size="11" fill="#9198a1">Mar</text>
@@ -385,12 +385,13 @@
 <rect class="day" data-tip="34 prompts on December 27th." x="706" y="44" width="10" height="10" rx="2" fill="#2ea043" stroke="rgba(240,246,252,0.06)"><title>34 prompts on December 27th.</title></rect>
 <rect class="day" data-tip="74 prompts on December 28th." x="706" y="57" width="10" height="10" rx="2" fill="#56d364" stroke="rgba(240,246,252,0.06)"><title>74 prompts on December 28th.</title></rect>
 <rect class="day" data-tip="31 prompts on December 29th." x="706" y="70" width="10" height="10" rx="2" fill="#2ea043" stroke="rgba(240,246,252,0.06)"><title>31 prompts on December 29th.</title></rect>
-<rect class="day" data-tip="49 prompts on December 30th." x="706" y="83" width="10" height="10" rx="2" fill="#56d364" stroke="rgba(240,246,252,0.06)"><title>49 prompts on December 30th.</title></rect>
+<rect class="day" data-tip="53 prompts on December 30th." x="706" y="83" width="10" height="10" rx="2" fill="#56d364" stroke="rgba(240,246,252,0.06)"><title>53 prompts on December 30th.</title></rect>
+<rect class="day" data-tip="No prompts on December 31st." x="706" y="96" width="10" height="10" rx="2" fill="#151b23" stroke="rgba(240,246,252,0.06)"><title>No prompts on December 31st.</title></rect>
 <rect x="30" y="142" width="10" height="10" rx="2" fill="#033a16" stroke="rgba(240,246,252,0.06)"/>
 <rect x="43" y="142" width="10" height="10" rx="2" fill="#196c2e" stroke="rgba(240,246,252,0.06)"/>
 <rect x="56" y="142" width="10" height="10" rx="2" fill="#2ea043" stroke="rgba(240,246,252,0.06)"/>
 <rect x="69" y="142" width="10" height="10" rx="2" fill="#56d364" stroke="rgba(240,246,252,0.06)"/>
-<text x="86" y="151" font-size="11" fill="#9198a1">Logged: 2,251 prompts in Claude Code's local logs</text>
+<text x="86" y="151" font-size="11" fill="#9198a1">Logged: 2,255 prompts in Claude Code's local logs</text>
 <rect x="30" y="160" width="10" height="10" rx="2" fill="#0c2d6b" stroke="rgba(240,246,252,0.06)"/>
 <rect x="43" y="160" width="10" height="10" rx="2" fill="#1158c7" stroke="rgba(240,246,252,0.06)"/>
 <rect x="56" y="160" width="10" height="10" rx="2" fill="#388bfd" stroke="rgba(240,246,252,0.06)"/>
