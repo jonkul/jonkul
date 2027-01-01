@@ -387,6 +387,7 @@
 <rect class="day" data-tip="31 prompts on December 29th." x="706" y="70" width="10" height="10" rx="2" fill="#2ea043" stroke="rgba(240,246,252,0.06)"><title>31 prompts on December 29th.</title></rect>
 <rect class="day" data-tip="117 prompts on December 30th." x="706" y="83" width="10" height="10" rx="2" fill="#56d364" stroke="rgba(240,246,252,0.06)"><title>117 prompts on December 30th.</title></rect>
 <rect class="day" data-tip="169 prompts on December 31st." x="706" y="96" width="10" height="10" rx="2" fill="#56d364" stroke="rgba(240,246,252,0.06)"><title>169 prompts on December 31st.</title></rect>
+<rect class="day" data-tip="No prompts on January 1st." x="706" y="109" width="10" height="10" rx="2" fill="#151b23" stroke="rgba(240,246,252,0.06)"><title>No prompts on January 1st.</title></rect>
 <rect x="30" y="142" width="10" height="10" rx="2" fill="#033a16" stroke="rgba(240,246,252,0.06)"/>
 <rect x="43" y="142" width="10" height="10" rx="2" fill="#196c2e" stroke="rgba(240,246,252,0.06)"/>
 <rect x="56" y="142" width="10" height="10" rx="2" fill="#2ea043" stroke="rgba(240,246,252,0.06)"/>
